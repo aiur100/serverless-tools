@@ -24,6 +24,6 @@
   },
   "homepage": "https://github.com/aiur100/serverless-tools#readme",
   "dependencies": {
-    "uuid": "^3.3.3"
+    "uuid": "^14.0.0"
   }
 }
